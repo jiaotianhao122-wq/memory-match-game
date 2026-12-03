@@ -1,5 +1,9 @@
 # 기억 짝맞추기 게임 / 记忆翻牌配对游戏
 
+## 온라인 체험 주소 / 在线体验链接
+- 웹 사이트 (GitHub Pages) / 在线网站：https://jiaotianhao122-wq.github.io/memory-match-game/
+- GitHub 저장소 / 代码仓库：https://github.com/jiaotianhao122-wq/memory-match-game
+
 ## 프로젝트 소개 / 项目简介
 브라우저에서 바로 플레이할 수 있는 간단한 카드 짝맞추기 웹 게임입니다.
 这是一个可以在浏览器中直接游玩的简单卡牌配对网页小游戏。
